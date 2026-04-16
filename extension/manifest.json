@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "DNS Alert",
+  "version": "1.0",
+  "permissions": ["tabs", "notifications"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon.png"
+  }
+}
